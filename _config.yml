@@ -1,0 +1,19 @@
+title: "Garagat.ai: trusted Dubai car care, booked in a tap"
+description: "Garagat.ai is a UAE app to book trusted car care: PPF, ceramic coating, window tinting, detailing and servicing at checked partner garages. Service guaranteed."
+url: "https://maq-technology.github.io"
+baseurl: "/garagat-ai"
+lang: en
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+logo: https://garagat.ai/assets/logo-mark.svg
+author: The Garagat team
+twitter:
+  card: summary
+social:
+  name: Garagat.ai
+  links:
+    - https://garagat.ai/
+    - https://apps.apple.com/ae/app/garagat-ai/id6766554701
+    - https://play.google.com/store/apps/details?id=maq.garagat.app
