@@ -4,6 +4,8 @@
 
 *Last updated: 16 December 2026 · The Garagat team*
 
+[النسخة العربية](https://maq-technology.github.io/garagat-ai/ar/)
+
 ---
 
 ## Garagat in short
